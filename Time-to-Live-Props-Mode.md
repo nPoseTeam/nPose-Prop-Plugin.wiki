@@ -1,0 +1,1 @@
+Props can have a specific life span and derez after a specified amount of time.
