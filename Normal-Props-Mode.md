@@ -1,0 +1,1 @@
+Props can be rezzed in association with a pose set and will be derezzed upon changing to another pose set.
