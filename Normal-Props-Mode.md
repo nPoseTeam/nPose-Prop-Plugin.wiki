@@ -1,4 +1,4 @@
-Props can be rezzed in association with a pose set and will be derezzed upon changing to another pose set.
+Props can be rezzed in association with a pose set automatically or manually and will be derezzed upon changing to another pose set.
 
 To automatically rez a prop when selecting a pose set simply add an additional [PROP](https://github.com/HowardBaxton/nPose/wiki/NC-Contents#prop) line in the same notecard as the pose set and omit the optional "explicit" parameter in that PROP line.
 Now this prop will rez when the pose set is selected from the menu and die when the pose set is changed.
