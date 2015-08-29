@@ -1,6 +1,6 @@
 # Table of contents
 
-[[Prop Plugin Wiki|home]]
+[[Prop Plugin Wiki|Prop Plugin Wiki]]
 * [[Initial Prop Preparation]]
 * [[Normal Props Mode]]
 * [[Explicit Props Mode]]
