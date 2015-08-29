@@ -1,5 +1,9 @@
 Props can be rezzed in association with a pose set and will be derezzed upon changing to another pose set.
 
-[link text itself](https://github.com/HowardBaxton/nPose/wiki/NC-Contents#prop):
+To automatically rez a prop when selecting a pose set simply add an additional [PROP](https://github.com/HowardBaxton/nPose/wiki/NC-Contents#prop) line in the same notecard as the pose set and omit the optional "explicit" parameter in that PROP line.
+Now this prop will rez when the pose set is selected from the menu and die when the pose set is changed.
 
-Just a test.
+To manually rez a prop, create a BTN type notecard which contains the [PROP](https://github.com/HowardBaxton/nPose/wiki/NC-Contents#prop) line and omit the optional "explicit" parameter in that PROP line.
+Now the prop will be rezzed on demand from a menu button click and die when the pose set is changed.
+
+
