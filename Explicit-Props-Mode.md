@@ -1,0 +1,1 @@
+Props can be rezzed in an explicit fashion and will stay rezzed until explicitly told to derez.
