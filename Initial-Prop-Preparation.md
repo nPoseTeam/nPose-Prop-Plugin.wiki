@@ -1,0 +1,1 @@
+Rez the item that will become a prop.
