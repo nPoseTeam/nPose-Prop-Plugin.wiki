@@ -6,3 +6,4 @@
     * [[Normal Props Mode]]
     * [[Explicit Props Mode]]
     * [[Time to Live Props Mode]]
+* [[Mode 'quiet']]
