@@ -6,4 +6,4 @@ Now this prop will rez when the pose set is selected from the menu and die when 
 * To manually rez a prop, create a [BTN](https://github.com/HowardBaxton/nPose/wiki/Menu-System#btn) type notecard which contains the [PROP](https://github.com/HowardBaxton/nPose/wiki/NC-Contents#prop) line and omit the optional "explicit" parameter in that PROP line.
 Now the prop will be rezzed on demand from a menu button click and die when the pose set is changed.
 
-Normal props (like all props) will automatically dies if the parent (rezzing) build no longer exists in the same region.
+Normal props (like all props) will automatically die if the parent (rezzing) build no longer exists in the same region.
