@@ -2,4 +2,3 @@
 
 [PROP](https://github.com/HowardBaxton/nPose/wiki/NC-Contents#prop) may become very noisy in objects that are meant to move in-world such as [[Click Object to TempAttach|https://github.com/HowardBaxton/Temp-Attach-Plugin/wiki/Click Object to TempAttach]] where the object will be attached to the Avatar with the [PROP](https://github.com/HowardBaxton/nPose/wiki/NC-Contents#prop) utilized as well.
 
-[[Page|https://github.com/HowardBaxton/Temp-Attach-Plugin/wiki]]
